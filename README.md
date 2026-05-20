@@ -65,8 +65,8 @@ Flip test-time augmentation averages predictions over the original image and fli
 
 $$
 P_{TTA}(x)
-= \sum_{t \in \{\operatorname{Id}, \operatorname{hflip}, \operatorname{vflip}, \operatorname{hvflip}\}}
-t^{-1}\left(\operatorname{softmax}(f_\theta(t(x)))\right)
+= \sum_{t \in \{\mathrm{Id}, \mathrm{hflip}, \mathrm{vflip}, \mathrm{hvflip}\}}
+t^{-1}\left(\mathrm{softmax}(f_\theta(t(x)))\right)
 $$
 
 $$
@@ -80,8 +80,8 @@ The DC-Swin + UnetFormer experiment uses the same direct probability-sum idea ac
 $$
 P_{ensemble}(x)
 = \sum_{m \in \{\text{UnetFormer}, \text{DC-Swin}\}}
-\sum_{t \in \{\operatorname{Id}, \operatorname{hflip}, \operatorname{vflip}, \operatorname{hvflip}\}}
-t^{-1}\left(\operatorname{softmax}(f_m(t(x)))\right)
+\sum_{t \in \{\mathrm{Id}, \mathrm{hflip}, \mathrm{vflip}, \mathrm{hvflip}\}}
+t^{-1}\left(\mathrm{softmax}(f_m(t(x)))\right)
 $$
 
 $$
